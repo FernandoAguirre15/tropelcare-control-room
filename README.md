@@ -31,8 +31,5 @@ npm run preview    # Preview del build
 npm run typecheck  # Verifica tipos sin compilar
 ```
 
-## Deploy
 
-<!-- Agrega el link del deploy aquí -->
-[Ver deploy →](https://...)
 
